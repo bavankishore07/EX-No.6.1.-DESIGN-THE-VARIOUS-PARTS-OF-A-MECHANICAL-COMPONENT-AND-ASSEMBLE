@@ -25,23 +25,23 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+STEP 1:
+Study the given model and identify the parts that need to be assembled.
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+STEP 2: Importing the components.
+Import all the required components (Finger, Gear Linkage, Secondary Linkage and Base) into the assembly project. Use Insert > Insert Derive to bring the parts into the
+workspace.
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+STEP 3:
+Position the Base component on the X-Y plane to establish the reference for the assembly.
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+STEP 4: Aligning the components
+Place the Gear Linkage in its corresponding slot on the Base. Select Modify > Align, choose the source (From) coordinates first, and then select the target (To)
+coordinates on the Base. If the component is not oriented correctly, use Flip to adjust it to the required position.
 
+STEP 5:
+Repeat the alignment process for the remaining components, fitting each one into its respective slot on the Base
 ### Note: 
 If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
 
